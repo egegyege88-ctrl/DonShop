@@ -1,0 +1,82 @@
+menu-title: "&8Донат-магазин сфер"
+menu-size: 27
+messages:
+  no-permission: "&cУ вас нет прав."
+  not-enough: "&cНедостаточно поинтов! Нужно: &e%price%&c, у вас: &e%balance%"
+  bought: "&aВы купили %sphere%&a!"
+  reloaded: "&aКонфиг перезагружен."
+  only-player: "Только для игроков."
+  error: "&cОшибка покупки, обратитесь к администрации."
+spheres:
+  deathbringer:
+    name: "Сфера Смертоносца"
+    color: "#B30000"
+    texture: ""
+    price: 500
+    slot: 10
+    lore: ["&7Сила III и Спешка II на 5 минут"]
+    effects: ["INCREASE_DAMAGE:3:300", "FAST_DIGGING:2:300"]
+    commands: []
+  speed:
+    name: "Сфера Ветра"
+    color: "#00E5FF"
+    texture: ""
+    price: 250
+    slot: 12
+    lore: ["&7Скорость III и Прыгучесть II на 5 минут"]
+    effects: ["SPEED:3:300", "JUMP:2:300"]
+    commands: []
+  life:
+    name: "Сфера Жизни"
+    color: "#FF4D88"
+    texture: ""
+    price: 400
+    slot: 14
+    lore: ["&7Регенерация III и Поглощение IV на 3 минуты"]
+    effects: ["REGENERATION:3:180", "ABSORPTION:4:180"]
+    commands: []
+  guard:
+    name: "Сфера Стража"
+    color: "#6C7A89"
+    texture: ""
+    price: 350
+    slot: 16
+    lore: ["&7Сопротивление III и Огнестойкость на 5 минут"]
+    effects: ["DAMAGE_RESISTANCE:3:300", "FIRE_RESISTANCE:1:300"]
+    commands: []
+  sea:
+    name: "Сфера Глубин"
+    color: "#1E5BFF"
+    texture: ""
+    price: 300
+    slot: 19
+    lore: ["&7Подводное дыхание и Дельфин III на 10 минут"]
+    effects: ["WATER_BREATHING:1:600", "DOLPHINS_GRACE:3:600"]
+    commands: []
+  forest:
+    name: "Сфера Природы"
+    color: "#2ECC40"
+    texture: ""
+    price: 300
+    slot: 21
+    lore: ["&7Удача III и Насыщение на 10 минут"]
+    effects: ["LUCK:3:600", "SATURATION:1:600"]
+    commands: []
+  sun:
+    name: "Сфера Рассвета"
+    color: "#FFD000"
+    texture: ""
+    price: 450
+    slot: 23
+    lore: ["&7Ночное зрение и Свечение на 15 минут"]
+    effects: ["NIGHT_VISION:1:900", "GLOWING:1:900"]
+    commands: []
+  void:
+    name: "Сфера Бездны"
+    color: "#9B30FF"
+    texture: ""
+    price: 1000
+    slot: 25
+    lore: ["&7Сила II, Скорость II, Регенерация II на 10 минут", "&7+ алмазный блок"]
+    effects: ["INCREASE_DAMAGE:2:600", "SPEED:2:600", "REGENERATION:2:600"]
+    commands: ["give %player% diamond_block 1"]
