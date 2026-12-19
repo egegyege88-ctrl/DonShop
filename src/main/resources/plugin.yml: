@@ -1,14 +1,14 @@
 name: DonShop
-version: ${project.version}
+version: 1.1.0
 main: ru.donshop.DonShop
 api-version: '1.16'
 depend: [PlayerPoints]
 commands:
   donshop:
-    description: Открыть магазин сфер
-    usage: /donshop [reload]
+    description: Open the sphere shop
+    usage: /donshop
 permissions:
   donshop.use:
     default: true
   donshop.admin:
-    default: op
+    default: op 
