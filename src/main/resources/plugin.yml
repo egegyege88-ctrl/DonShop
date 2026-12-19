@@ -11,4 +11,4 @@ permissions:
   donshop.use:
     default: true
   donshop.admin:
-    default: op 
+    default: op
